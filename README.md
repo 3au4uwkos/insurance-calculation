@@ -51,7 +51,7 @@ REST API для расчета стоимости страховки для вы
 ### Установка
 ```bash
 # Создание проекта
-git clone 
+git clone https://github.com/3au4uwkos/insurance-calculation.git
 
 # Установка зависимостей
 composer install
