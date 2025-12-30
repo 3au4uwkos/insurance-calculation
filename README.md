@@ -227,7 +227,7 @@ private const array RATE_MAP = [
 
 **Матвей Зайцев**  
 Email: [3au4uwkos@gmail.com](mailto:3au4uwkos@gmail.com)  
-GitHub: [https://github.com/username](https://github.com/username)
+GitHub: [https://github.com/username](https://github.com/3au4uwkos)
 
 ## 📄 Лицензия
 
